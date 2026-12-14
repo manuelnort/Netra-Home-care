@@ -84,8 +84,8 @@ export default function BecomeAHouseHelpPage() {
             Start your application
             <ArrowRight size={18} aria-hidden />
           </Link>
-          <Link href="/house-help-login/" className="btn btn--secondary">
-            Check my application
+          <Link href="/contact/?topic=application" className="btn btn--secondary">
+            Ask about my application
           </Link>
         </div>
       </PageHeader>

@@ -25,10 +25,10 @@ export const photos: Record<string, Photo> = {
   },
   "live-in-house-help": {
     src: asset("/images/live-in-house-help.jpg"),
-    alt: "A woman relaxing on a wooden sofa in a living room with a red wall",
-    credit: "Alioune SEYE",
-    creditUrl: "https://unsplash.com/@aliounepic",
-    source: "https://unsplash.com/photos/woman-in-checkered-dress-on-sofa-Hp2PFbBdg4w",
+    alt: "A woman steaming the curtains by a window at home",
+    credit: "Cord Allman",
+    creditUrl: "https://unsplash.com/@cordallman",
+    source: "https://unsplash.com/photos/a-woman-in-a-black-shirt-and-leggings-ironing-a-blue-sheet-YsJk7OR3r1I",
   },
   "live-out-house-help": {
     src: asset("/images/live-out-house-help.jpg"),
@@ -67,10 +67,10 @@ export const photos: Record<string, Photo> = {
   },
   "temporary-house-help": {
     src: asset("/images/temporary-house-help.jpg"),
-    alt: "A room full of packed moving boxes and plants",
-    credit: "Dina Badamshina",
-    creditUrl: "https://unsplash.com/@dinaamazing",
-    source: "https://unsplash.com/photos/a-room-filled-with-lots-of-boxes-and-plants-j7vbBmTHmjY",
+    alt: "A woman carrying a cleaning caddy and a broom up the stairs of a home",
+    credit: "Josue Michel",
+    creditUrl: "https://unsplash.com/@josuemichelphotography",
+    source: "https://unsplash.com/photos/woman-cleaning-stairs-in-home-FhsFUo-Wfc0",
   },
   "page-about": {
     src: asset("/images/page-about.jpg"),
@@ -127,12 +127,5 @@ export const photos: Record<string, Photo> = {
     credit: "National Cancer Institute",
     creditUrl: "https://unsplash.com/@nci",
     source: "https://unsplash.com/photos/family-playing-board-games-VJVsEnR_vNE",
-  },
-  "page-login": {
-    src: asset("/images/page-login.jpg"),
-    alt: "A mother and daughter smiling together",
-    credit: "Joshua Duneebon",
-    creditUrl: "https://unsplash.com/@joshduneebon",
-    source: "https://unsplash.com/photos/woman-in-purple-and-yellow-dress-smiling-G8fEocK6g4w",
   },
 };

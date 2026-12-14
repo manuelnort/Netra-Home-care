@@ -51,11 +51,6 @@ export function SiteHeader() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link href="/login/" aria-current={pathname.startsWith("/login") ? "page" : undefined}>
-                Sign in
-              </Link>
-            </li>
           </ul>
         </nav>
 
@@ -101,9 +96,6 @@ export function SiteHeader() {
           <div className="btn-row">
             <Link href="/request/" className="btn btn--accent">
               Request a house help
-            </Link>
-            <Link href="/login/" className="btn btn--secondary">
-              Sign in
             </Link>
           </div>
         </nav>

@@ -30,7 +30,6 @@ export function SiteFooter() {
               <li><Link href="/request/">Request a house help</Link></li>
               <li><Link href="/services/">Services</Link></li>
               <li><Link href="/how-it-works/">How it works</Link></li>
-              <li><Link href="/login/">Sign in</Link></li>
             </ul>
           </div>
 
@@ -39,7 +38,6 @@ export function SiteFooter() {
             <ul>
               <li><Link href="/become-a-house-help/">Become a house help</Link></li>
               <li><Link href="/become-a-house-help/apply/">Apply now</Link></li>
-              <li><Link href="/house-help-login/">Sign in</Link></li>
             </ul>
           </div>
 

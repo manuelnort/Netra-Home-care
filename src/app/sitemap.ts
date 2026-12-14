@@ -4,7 +4,7 @@ import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-// Public marketing pages only. Sign-in pages and anything private stay out.
+// Public marketing pages only.
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
